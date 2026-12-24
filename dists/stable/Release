@@ -1,0 +1,16 @@
+Codename: stable
+Date: Thu, 24 Dec 2026 18:31:08 UTC
+Architectures: amd64
+Components: main
+MD5Sum:
+ 184729751673f0b6ab45bca0ee5dbf96 1092 main/binary-amd64/Packages
+ 5f4a359c77eb514fbac123a3a97b43c1 678 main/binary-amd64/Packages.gz
+ 063287201b2354699acfe229a752201d 36 main/binary-amd64/Release
+SHA1:
+ 789d6b25769bf0aa64b6d7db20f2a4a5e254c86c 1092 main/binary-amd64/Packages
+ daa7128ea3ed0fd765d97f428b3a0e473e981ce1 678 main/binary-amd64/Packages.gz
+ f9082edea14092794f38390390e06abf8a922f7d 36 main/binary-amd64/Release
+SHA256:
+ 5b4a6ec334a12162ac0b1a8178aa9a5d1cc57d3ddcfdea2d7c2e4cb8fe9238ea 1092 main/binary-amd64/Packages
+ d3d1bb2e818c16e3e2ea1c2c0376f46a81d39370414d32f51dc018a7cfa40e5d 678 main/binary-amd64/Packages.gz
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8 36 main/binary-amd64/Release
